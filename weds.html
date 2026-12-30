@@ -1,0 +1,613 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Omkar Weds Apurva | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(135deg,#f8e3e7,#fff9f4,#f2d9df);
+    font-family: 'Cormorant Garamond',serif;
+    overflow-x: hidden;
+}
+
+#sparkles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.sparkle {
+    position: absolute;
+    bottom: -20px;
+    color: #c49a59;
+    animation: float 9s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0); opacity: 0; }
+    20% { opacity: .8; }
+    100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+.card {
+    position: relative;
+    width: 100%;
+    max-width: 680px;
+    padding: 35px 25px;
+    text-align: center;
+    background: linear-gradient(145deg,#fffaf7,#fce9ed,#fff8f3);
+    border: 4px double #c69b59;
+    outline: 1px solid #c69b59;
+    outline-offset: 7px;
+    box-shadow: 0 15px 45px #9e687033;
+    animation: appear 1.5s ease;
+    z-index: 2;
+    overflow: hidden;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(35px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.corner-flower {
+    position: absolute;
+    width: 125px;
+    opacity: .85;
+    pointer-events: none;
+}
+
+.left-flower {
+    top: 0;
+    left: 0;
+}
+
+.right-flower {
+    top: 0;
+    right: 0;
+    transform: scaleX(-1);
+}
+
+.bottom-flower {
+    bottom: 0;
+    left: 0;
+    transform: scaleY(-1);
+}
+
+.bottom-right-flower {
+    bottom: 0;
+    right: 0;
+    transform: scale(-1);
+}
+
+.mantra {
+    font-family: 'Noto Serif Devanagari',serif;
+    font-size: 20px;
+    color: #a4774c;
+    margin-top: 15px;
+}
+
+.om {
+    font-family: 'Noto Serif Devanagari',serif;
+    font-size: 52px;
+    color: #bd9251;
+    margin: 10px;
+}
+
+.main-flower {
+    font-size: 40px;
+    margin: 15px;
+}
+
+.title {
+    font-family: 'Noto Serif Devanagari',serif;
+    font-size: 29px;
+    color: #a75e68;
+}
+
+.intro {
+    font-size: 19px;
+    color: #896b62;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+.divider {
+    color: #c49a59;
+    margin: 23px 0;
+    font-size: 22px;
+}
+
+.name-label {
+    font-size: 14px;
+    color: #ae8952;
+    letter-spacing: 5px;
+}
+
+.name {
+    font-family: 'Great Vibes',cursive;
+    font-size: clamp(65px,12vw,105px);
+    font-weight: 400;
+    color: #b16f80;
+    animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #eac5c9; }
+    to { text-shadow: 0 0 23px #c999a0; }
+}
+
+.weds {
+    color: #bd9251;
+    font-size: 19px;
+    letter-spacing: 7px;
+    margin: 10px;
+}
+
+.heart {
+    display: inline-block;
+    color: #c77d89;
+    animation: heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.4); }
+}
+
+.marathi {
+    font-family: 'Noto Serif Devanagari',serif;
+    color: #a76c72;
+    font-size: 19px;
+    line-height: 1.9;
+    margin: 20px;
+}
+
+.message {
+    font-size: 20px;
+    color: #876a61;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* Decorative wedding illustration */
+
+.mandap {
+    width: 100%;
+    max-width: 430px;
+    display: block;
+    margin: 30px auto;
+    filter: drop-shadow(0 8px 8px #bb879455);
+}
+
+.details {
+    border-top: 1px solid #c6a16a;
+    border-bottom: 1px solid #c6a16a;
+    padding: 25px 10px;
+    margin-top: 20px;
+}
+
+.details h2 {
+    font-size: 18px;
+    letter-spacing: 4px;
+    color: #a57d51;
+}
+
+.date-box {
+    margin-top: 20px;
+    padding: 20px;
+    background: #fff7f4;
+    border: 1px solid #dfc79d;
+}
+
+.date-label {
+    letter-spacing: 4px;
+    color: #aa8658;
+    font-size: 13px;
+}
+
+.date-number {
+    font-size: 75px;
+    color: #b1747d;
+    font-weight: 400;
+}
+
+.month {
+    letter-spacing: 4px;
+    color: #987653;
+    font-size: 19px;
+}
+
+.marathi-date {
+    font-family: 'Noto Serif Devanagari',serif;
+    color: #a76c72;
+    margin-top: 15px;
+}
+
+.venue {
+    margin-top: 25px;
+}
+
+.venue h3 {
+    color: #ae8952;
+    letter-spacing: 4px;
+    margin: 10px;
+}
+
+.venue-name {
+    font-size: 26px;
+    color: #a66b74;
+}
+
+.location {
+    font-size: 18px;
+    color: #876a61;
+    margin-top: 8px;
+}
+
+/* Decorative flower image */
+
+.flower-image {
+    width: 180px;
+    max-width: 60%;
+    margin: 20px auto;
+    display: block;
+}
+
+.blessing {
+    font-family: 'Noto Serif Devanagari',serif;
+    color: #a76c72;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: 1px solid #bd955d;
+    border-radius: 30px;
+    background: linear-gradient(120deg,#c79c61,#f4dfb6);
+    color: #674735;
+    cursor: pointer;
+    font-family: 'Poppins',sans-serif;
+    transition: .4s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px #cda66a88;
+}
+
+.surprise {
+    display: none;
+    padding: 20px;
+    margin-top: 20px;
+    background: #fff5f3;
+    border: 1px dashed #c49a59;
+    color: #a76c72;
+    line-height: 2;
+}
+
+.surprise.show {
+    display: block;
+    animation: appear 1s ease;
+}
+
+.footer {
+    color: #b18c5e;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-top: 30px;
+}
+
+@media(max-width:480px) {
+    .card { padding: 30px 15px; }
+    .corner-flower { width: 85px; }
+    .name { font-size: 72px; }
+    .title { font-size: 25px; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="sparkles"></div>
+
+<main class="card">
+
+<!-- Floral corner illustrations -->
+
+<svg class="corner-flower left-flower" viewBox="0 0 140 140">
+<g fill="#df9da9" opacity=".8">
+<ellipse cx="28" cy="28" rx="13" ry="25" transform="rotate(-35 28 28)"/>
+<ellipse cx="53" cy="25" rx="13" ry="25" transform="rotate(35 53 25)"/>
+<ellipse cx="28" cy="58" rx="13" ry="25" transform="rotate(35 28 58)"/>
+<ellipse cx="56" cy="55" rx="13" ry="25" transform="rotate(-35 56 55)"/>
+</g>
+<circle cx="42" cy="42" r="10" fill="#d4a44e"/>
+<path d="M0 0 Q60 20 85 90" stroke="#9eae83" stroke-width="3" fill="none"/>
+<path d="M75 65 Q100 25 120 55 Q95 80 75 65" fill="#9eae83"/>
+<path d="M50 85 Q15 75 20 110 Q45 112 50 85" fill="#a8b88e"/>
+</svg>
+
+<svg class="corner-flower right-flower" viewBox="0 0 140 140">
+<g fill="#e4a8b2">
+<ellipse cx="28" cy="28" rx="13" ry="25" transform="rotate(-35 28 28)"/>
+<ellipse cx="53" cy="25" rx="13" ry="25" transform="rotate(35 53 25)"/>
+<ellipse cx="28" cy="58" rx="13" ry="25" transform="rotate(35 28 58)"/>
+<ellipse cx="56" cy="55" rx="13" ry="25" transform="rotate(-35 56 55)"/>
+</g>
+<circle cx="42" cy="42" r="10" fill="#d4a44e"/>
+<path d="M0 0 Q60 20 85 90" stroke="#9eae83" stroke-width="3" fill="none"/>
+<path d="M75 65 Q100 25 120 55 Q95 80 75 65" fill="#9eae83"/>
+</svg>
+
+<p class="mantra">॥ श्री गणेशाय नमः ॥</p>
+
+<div class="om">ॐ</div>
+
+<div class="main-flower">🌸 🌿 🌸</div>
+
+<h1 class="title">शुभ विवाह सोहळा</h1>
+
+<p class="intro">
+Together with their families<br>
+We cordially invite you to celebrate<br>
+the beautiful union of two hearts.
+</p>
+
+<div class="divider">✧ ───── ❀ ───── ✧</div>
+
+<p class="name-label">MR.</p>
+<h1 class="name">Omkar</h1>
+
+<p class="weds">WEDS <span class="heart">♥</span></p>
+
+<p class="name-label">MRS.</p>
+<h1 class="name">Apurva</h1>
+
+<div class="divider">✧ ───── ❀ ───── ✧</div>
+
+<p class="marathi">
+दोन जीवांचे सुंदर मिलन,<br>
+प्रेमाच्या नव्या प्रवासाची सुरुवात!
+</p>
+
+<p class="message">
+Two souls, one destination,<br>
+a lifetime of love and happiness.
+</p>
+
+<!-- Traditional Indian wedding mandap illustration -->
+
+<svg class="mandap" viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="gold" x1="0" x2="1">
+<stop offset="0" stop-color="#b98239"/>
+<stop offset=".5" stop-color="#f1d18b"/>
+<stop offset="1" stop-color="#bd8a42"/>
+</linearGradient>
+</defs>
+
+<!-- Background arch -->
+<path d="M55 260 V125 Q210 -30 365 125 V260 Z"
+fill="#f5e2d9" stroke="url(#gold)" stroke-width="5"/>
+
+<path d="M75 260 V130 Q210 0 345 130 V260"
+fill="none" stroke="#d3a45f" stroke-width="2"/>
+
+<!-- Roof -->
+<path d="M40 125 Q210 -60 380 125 L345 125 Q210 -10 75 125 Z"
+fill="#d9a4a5" stroke="#b88b50" stroke-width="4"/>
+
+<!-- Roof decoration -->
+<circle cx="210" cy="45" r="9" fill="#d5a84f"/>
+<path d="M210 45 L190 72 L230 72 Z" fill="#d9a4a5" stroke="#b88b50" stroke-width="2"/>
+
+<!-- Pillars -->
+<g fill="#f5d8d4" stroke="#bd9251" stroke-width="3">
+<rect x="78" y="125" width="28" height="135" rx="5"/>
+<rect x="314" y="125" width="28" height="135" rx="5"/>
+</g>
+
+<!-- Pillar decorations -->
+<g fill="#d6a6a4">
+<path d="M78 145 L106 145 L92 160 Z"/>
+<path d="M314 145 L342 145 L328 160 Z"/>
+<path d="M78 220 L106 220 L92 235 Z"/>
+<path d="M314 220 L342 220 L328 235 Z"/>
+</g>
+
+<!-- Canopy -->
+<path d="M95 130 Q210 90 325 130" fill="none" stroke="#c39554" stroke-width="5"/>
+<path d="M110 140 Q210 110 310 140" fill="none" stroke="#d9a7a8" stroke-width="4"/>
+
+<!-- Hanging flowers -->
+<g fill="#df9eae">
+<circle cx="130" cy="145" r="7"/>
+<circle cx="160" cy="136" r="7"/>
+<circle cx="190" cy="130" r="7"/>
+<circle cx="220" cy="130" r="7"/>
+<circle cx="250" cy="136" r="7"/>
+<circle cx="280" cy="145" r="7"/>
+</g>
+
+<!-- Center seat -->
+<rect x="145" y="205" width="130" height="40" rx="8"
+fill="#d8a2a1" stroke="#b98b4f" stroke-width="3"/>
+
+<rect x="155" y="190" width="110" height="35" rx="12"
+fill="#f1d8d0" stroke="#b98b4f" stroke-width="3"/>
+
+<!-- Flowers at bottom -->
+<g fill="#e2a1ad">
+<circle cx="45" cy="260" r="12"/>
+<circle cx="65" cy="275" r="10"/>
+<circle cx="355" cy="260" r="12"/>
+<circle cx="375" cy="275" r="10"/>
+</g>
+
+<g fill="#d5a44e">
+<circle cx="45" cy="260" r="4"/>
+<circle cx="65" cy="275" r="4"/>
+<circle cx="355" cy="260" r="4"/>
+<circle cx="375" cy="275" r="4"/>
+</g>
+
+<!-- Floor -->
+<path d="M35 270 Q210 290 385 270"
+fill="none" stroke="#c49a59" stroke-width="3"/>
+
+</svg>
+
+<section class="details">
+
+<h2>THE WEDDING CEREMONY</h2>
+
+<div class="date-box">
+
+<p class="date-label">SAVE THE DATE</p>
+
+<h3 class="date-number">24</h3>
+
+<p class="month">JANUARY 2027</p>
+
+<p class="marathi-date">
+रविवार | २४ जानेवारी २०२७
+</p>
+
+</div>
+
+<div class="venue">
+
+<h3>⌖ VENUE</h3>
+
+<p class="venue-name">Front of Home</p>
+
+<p class="location">
+New Rajapur, Pattan Kodoli
+</p>
+
+</div>
+
+</section>
+
+<!-- Decorative lotus illustration -->
+
+<svg class="flower-image" viewBox="0 0 200 130">
+<g fill="#e5a5b1" stroke="#c48b83" stroke-width="1.5">
+<ellipse cx="100" cy="75" rx="17" ry="48"/>
+<ellipse cx="75" cy="78" rx="16" ry="43" transform="rotate(-30 75 78)"/>
+<ellipse cx="125" cy="78" rx="16" ry="43" transform="rotate(30 125 78)"/>
+<ellipse cx="52" cy="90" rx="14" ry="34" transform="rotate(-55 52 90)"/>
+<ellipse cx="148" cy="90" rx="14" ry="34" transform="rotate(55 148 90)"/>
+</g>
+<path d="M30 110 Q100 125 170 110" fill="none" stroke="#9cad80" stroke-width="4"/>
+<circle cx="100" cy="70" r="8" fill="#e2bd64"/>
+</svg>
+
+<p class="blessing">
+आपली उपस्थिती आणि शुभाशीर्वाद<br>
+हीच आमच्यासाठी अनमोल भेट!
+</p>
+
+<p class="message">
+Your presence will make our celebration<br>
+even more special.
+</p>
+
+<button id="celebrateBtn">
+✨ Celebrate With Us ✨
+</button>
+
+<div id="surprise" class="surprise">
+<h2>आमंत्रण स्वीकारावे!</h2>
+<p>With love, Omkar & Apurva ❤️</p>
+<p>We await your presence!</p>
+</div>
+
+<p class="footer">MADE WITH LOVE</p>
+<p class="name" style="font-size:42px;margin-top:10px">
+Omkar ♡ Apurva
+</p>
+
+<svg class="corner-flower bottom-flower" viewBox="0 0 140 140">
+<g fill="#df9da9">
+<ellipse cx="28" cy="28" rx="13" ry="25"/>
+<ellipse cx="53" cy="25" rx="13" ry="25"/>
+<ellipse cx="28" cy="58" rx="13" ry="25"/>
+</g>
+<circle cx="42" cy="42" r="10" fill="#d4a44e"/>
+</svg>
+
+<svg class="corner-flower bottom-right-flower" viewBox="0 0 140 140">
+<g fill="#df9da9">
+<ellipse cx="28" cy="28" rx="13" ry="25"/>
+<ellipse cx="53" cy="25" rx="13" ry="25"/>
+<ellipse cx="28" cy="58" rx="13" ry="25"/>
+</g>
+<circle cx="42" cy="42" r="10" fill="#d4a44e"/>
+</svg>
+
+</main>
+
+<script>
+const sparkleContainer =
+document.getElementById("sparkles");
+
+for (let i = 0; i < 45; i++) {
+    const sparkle = document.createElement("span");
+
+    sparkle.className = "sparkle";
+    sparkle.innerHTML = "✧";
+
+    sparkle.style.left = Math.random() * 100 + "%";
+    sparkle.style.animationDuration =
+        (5 + Math.random() * 10) + "s";
+
+    sparkle.style.animationDelay =
+        Math.random() * 10 + "s";
+
+    sparkle.style.fontSize =
+        (10 + Math.random() * 15) + "px";
+
+    sparkleContainer.appendChild(sparkle);
+}
+
+const button = document.getElementById("celebrateBtn");
+const surprise = document.getElementById("surprise");
+
+button.addEventListener("click", () => {
+    surprise.classList.toggle("show");
+
+    if (surprise.classList.contains("show")) {
+        button.innerHTML = "♡ Thank You ♡";
+        surprise.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+    } else {
+        button.innerHTML = "✨ Celebrate With Us ✨";
+    }
+});
+</script>
+
+</body>
+</html>
